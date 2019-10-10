@@ -1,0 +1,1 @@
+Ide kerülnek majd azok a dolgok, amik szerintem elegek a megoldáshoz. 
