@@ -1,4 +1,4 @@
-01-02: 2005., Lottó, Vigenere-tábla
+01-02: 2005., Lottó, Vigenere-tábla\n
 03-05: 2006., Telefonszámla, Fehérje, Zenei adók 
 06-07: 2007., SMS szavak, Foci 
 08-09: 2008, SMS, Robot
